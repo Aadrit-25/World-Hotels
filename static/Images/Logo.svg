@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213 213">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 6px;
+      }
+
+      .cls-3 {
+        fill: #ed1c24;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" width="213" height="213" rx="56.5" ry="56.5"/>
+  <g>
+    <path class="cls-1" d="M49.82,51.01h113.36V124c0,7.79-1.65,15.52-5.11,22.5-3.83,7.74-10.21,15.49-20.43,15.49h-53.37c-8.75,0-17.33-3-23.89-8.8-5.66-5-10.58-12.6-10.58-23.88V51.01Z"/>
+    <path class="cls-1" d="M86.93,51.01v77.96s-1.02,33.02,20.77,33.02,19.06-33.02,19.06-33.02V51.01"/>
+    <line class="cls-2" x1="49.82" y1="104.12" x2="163.18" y2="104.12"/>
+  </g>
+</svg>
