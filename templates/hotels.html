@@ -1,0 +1,160 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{ url_for ('static',filename='css/hotels.css') }}">
+    <main>
+        <section class="hotels-title-container">
+            <div class="hotels-title">OUR HOTELS</div>
+            <div class="hotels-subtitle">Discover Our Hotels</div>
+            <div class="hotels-desc">Find the perfect stay from out handpicked collection<br> of world-class hotels.</div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.63,6.4l2.8-3.63q0.3-0.4 0.71-0.59T12,2t0.86,0.19t0.71,0.59l2.8,3.63l4.25,1.43q0.65,0.2 1.03,0.74t0.38,1.19q0,0.3-0.09,0.6t-0.29,0.57l-2.75,3.9l0.1,4.1q0.03,0.88-0.57,1.47T17.03,21q-0.05,0-0.55-0.07L12,19.68L7.53,20.93Q7.4,20.98 7.25,20.99T6.98,21q-0.8,0-1.4-0.6Q4.98,19.8 5,18.93L5.1,14.8L2.38,10.93q-0.2-0.28-0.29-0.57T2,9.75Q2,9.13 2.36,8.59T3.38,7.82L7.63,6.4ZM8.85,8.13L4,9.73L7.1,14.2L7,18.98l5-1.38L17,19l-0.1-4.8L20,9.77L15.15,8.13L12,4L8.85,8.13ZM12,11.5Z"/></svg>
+        </section>
+
+        <section class="hotel-cards-container">
+            
+            <div class="hotel-card">
+
+                <div class="hotel-card-image">
+                    <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-Aberdeen.jpg')}}"
+                        alt="World Hotel Aberdeen">
+
+                    <span class="hotel-category">City</span>
+                </div>
+
+                <div class="hotel-card-content">
+
+                    <h3>World Hotel Aberdeen</h3>
+
+                    <p class="hotel-location">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="17" height="17"
+                            viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                        Aberdeen
+                    </p>
+
+                    <div class="hotel-rating">
+                        ★★★★
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hotel-card">
+
+                <div class="hotel-card-image">
+                    <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-Birmingham.jpg')}}"
+                        alt="World Hotel Birmingham">
+
+                    <span class="hotel-category">City</span>
+                </div>
+
+                <div class="hotel-card-content">
+
+                    <h3>World Hotel Birmingham</h3>
+
+                    <p class="hotel-location">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="17" height="17"
+                            viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                        Birmingham
+                    </p>
+
+                    <div class="hotel-rating">
+                        ★★★★★
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hotel-card">
+
+                <div class="hotel-card-image">
+                    <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-London.jpg')}}"
+                        alt="World Hotel London">
+
+                    <span class="hotel-category">City</span>
+                </div>
+
+                <div class="hotel-card-content">
+
+                    <h3>World Hotel London</h3>
+
+                    <p class="hotel-location">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="17" height="17"
+                            viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                        London
+                    </p>
+
+                    <div class="hotel-rating">
+                        ★★★★★
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hotel-card">
+
+                <div class="hotel-card-image">
+                    <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-Oxford.jpg')}}"
+                        alt="World Hotel Oxford">
+
+                    <span class="hotel-category">City</span>
+                </div>
+
+                <div class="hotel-card-content">
+
+                    <h3>World Hotel Oxford</h3>
+
+                    <p class="hotel-location">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="17" height="17"
+                            viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                        Oxford
+                    </p>
+
+                    <div class="hotel-rating">
+                        ★★★★
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="hotel-booking-banner-container">
+            <img src="{{url_for('static',filename='Images/Hotels/hotel-booking-banner.jpg')}}" alt="Booking Banner">
+            <div class="banner-text-container">
+                <div class="banner-title">READY TO PLAN YOUR STAY?</div>
+                <div class="banner-subtitle">Book Your Perfect Stay Today</div>
+                <div class="banner-desc">Luxury, comfort and unforgettable experiences await you.</div>
+                <div class="banner-book-button">
+                    <button type="submit">
+                        <p>Book Now</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="black"><path d="M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+{% endblock %}
