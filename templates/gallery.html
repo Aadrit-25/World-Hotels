@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{ url_for ('static',filename='css/gallery.css')}}">
+    <main>
+        <div class="gallery-container">
+            <div class="gallery-content">
+                <p id="gallery-title">DISCOVER PLACES WORTH EXPLORING</p>
+                <p class="gallery-slogan">Explore Extraordinary Destinations</p>
+                <p class="gallery-desc">From iconic city skylines to charming historic streets,<br> explore destinations that make every journey memorable.</p>
+            </div>
+            <div class="image-container">
+                <img src="{{url_for('static',filename='Images/Gallery/Aberdeen-Gallery.jpg')}}" alt="Aberdeen">
+                <img src="{{url_for('static',filename='Images/Gallery/Belfast-Gallery.jpg')}}" alt="Belfast">
+                <img src="{{url_for('static',filename='Images/Gallery/Birmingham-Gallery.jpg')}}" alt="Birmingham">
+                <img src="{{url_for('static',filename='Images/Gallery/Bournemouth-Gallery.jpg')}}" alt="Bournemouth">
+                <img src="{{url_for('static',filename='Images/Gallery/Cardiff-Gallery.jpg')}}" alt="Cardiff">
+                <img src="{{url_for('static',filename='Images/Gallery/Edinburg-Gallery.jpg')}}" alt="Edinburg">
+                <img src="{{url_for('static',filename='Images/Gallery/Glasgow-Gallery.jpg')}}" alt="Glasgow">
+                <img src="{{url_for('static',filename='Images/Gallery/Kent-Gallery.jpg')}}" alt="Kent">
+                <img src="{{url_for('static',filename='Images/Gallery/London-Gallery.jpg')}}" alt="London">
+                <img src="{{url_for('static',filename='Images/Gallery/Manchester-Gallery.jpg')}}" alt="Manchester">
+                <img src="{{url_for('static',filename='Images/Gallery/NewCastle-Gallery.jpg')}}" alt="NewCastle">
+                <img src="{{url_for('static',filename='Images/Gallery/Norwich-Gallery.jpg')}}" alt="Norwich">
+                <img src="{{url_for('static',filename='Images/Gallery/Nottingham-Gallery.jpeg')}}" alt="Nottingham">
+                <img src="{{url_for('static',filename='Images/Gallery/Oxford-Gallery.jpg')}}" alt="Oxford">
+            </div>
+            <div class="back-to-top-container">
+                <a href="#gallery-title" id="back-to-top">
+                    <p>Back to Top</p>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11,20V7.82l-5.6,5.6L4,12l8-8l8,8l-1.4,1.42L13,7.82V20H11Z"/></svg>
+                </a>
+            </div>
+        </div>
+        
+    </main>
+{% endblock %}
