@@ -1,0 +1,163 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{url_for('static',filename='css/services.css')}}">
+    <main>
+        <section class="services-banner">
+            <div class="services-image-container">
+                <img src="{{url_for('static',filename='Images/Services/services-banner.png')}}" alt="service-banner">
+            </div>
+            <div class="services-image-texts">
+                <div class="services-image-title">OUR SERVICES</div>
+                <div class="services-image-slogan">Premium Services<br> for a Better Stay</div>
+                <div class="services-image-desc">At World Hotels, we go beyond accommodation<br> to offer a complete and enriching experience.</div>
+            </div>
+        </section>
+
+        <section class="services-cards-container">
+            <p class="services-cards-title">What We Offer</p>
+            <div class="services-cards">
+                <div class="services-card">
+                    <img src="{{url_for('static',filename='Images/Services/service-1.jpg')}}" alt="service-1">
+                    <div class="services-card-text-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M2,19V13q0-0.68 0.27-1.23Q2.55,11.23 3,10.8V8Q3,6.75 3.88,5.88T6,5h4q0.58,0 1.08,0.21Q11.58,5.43 12,5.8q0.43-0.38 0.93-0.59T14,5h4q1.25,0 2.13,0.88T21,8v2.8q0.45,0.43 0.73,0.97Q22,12.33 22,13v6H20V17H4v2H2Zm11-9h6V8q0-0.43-0.29-0.71T18,7H14q-0.42,0-0.71,0.29T13,8v2ZM5,10h6V8q0-0.43-0.29-0.71T10,7H6Q5.58,7 5.29,7.29T5,8v2ZM4,15H20V13q0-0.43-0.29-0.71T19,12H5q-0.42,0-0.71,0.29T4,13v2Zm16,0H4q0,0 0.29,0T5,15H19q0.43,0 0.71,0T20,15Z"/></svg>
+                        <div class="services-cards-texts">
+                            <p class="services-card-title">Luxurious Rooms</p>
+                            <p class="services-card-desc">Elegant and comfortable rooms for every traveller.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="services-card">
+                    <img src="{{url_for('static',filename='Images/Services/service-2.jpg')}}" alt="service-2">
+                    <div class="services-card-text-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M7,22V12.85q-1.27-0.35-2.14-1.4T4,9V2H6V9H7V2H9V9h1V2h2V9q0,1.4-0.86,2.45T9,12.85V22H7Zm10,0V14H14V7q0-2.07 1.46-3.54T19,2V22H17Z"/></svg>
+                        <div class="services-card-texts">
+                            <p class="services-card-title">Fine Dining</p>
+                            <p class="services-card-desc">Indulge in exquisite cuisine at our world-class restaurants.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="services-card">
+                    <img src="{{url_for('static',filename='Images/Services/service-3.jpg')}}" alt="service-3">
+                    <div class="services-card-text-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M12,22q-1.82-0.23-3.63-0.99q-1.8-0.76-3.21-2.19t-2.29-3.6T2,10V9H3Q4.28,9 5.63,9.32T8.15,10.3q0.3-2.15 1.36-4.41T12,2q1.43,1.63 2.49,3.89t1.36,4.41q1.18-0.65 2.52-0.97Q19.73,9 21,9h1v1q0,3.05-0.88,5.23t-2.29,3.6t-3.2,2.19T12,22Zm-0.05-2.05q-0.28-4.15-2.46-6.28T4.05,11.05q0.28,4.28 2.54,6.38q2.26,2.1 5.36,2.52ZM12,13.6q0.38-0.55 0.91-1.14q0.54-0.59 1.04-1.01q-0.05-1.43-0.56-2.97T12,5.45q-0.88,1.48-1.39,3.03t-0.56,2.97q0.5,0.43 1.05,1.01T12,13.6Zm1.95,5.9q0.92-0.3 1.92-0.88t1.86-1.56t1.48-2.46t0.74-3.55q-2.35,0.35-4.13,1.56T13.1,15.7q0.3,0.8 0.51,1.75t0.34,2.05ZM12,13.6Zm1.95,5.9Zm-2,0.45ZM13.1,15.7ZM12,22Z"/></svg>
+                        <div class="services-card-texts">
+                            <p class="services-card-title">Spa & Wellness</p>
+                            <p class="services-card-desc">Relax and rejuvenate with our premium spa services.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="services-card">
+                    <img src="{{url_for('static',filename='Images/Services/service-4.jpg')}}" alt="service-4">
+                    <div class="services-card-text-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M2,21V19q0.95,0 1.43-0.5T5.3,18t1.92,0.5T8.65,19t1.43-0.5T12,18t1.93,0.5T15.35,19t1.43-0.5T18.7,18t1.88,0.5T22,19v2q-1.47,0-1.94-0.5T18.7,20t-1.42,0.5T15.35,21t-1.93-0.5T12,20t-1.42,0.5T8.65,21T6.73,20.5T5.3,20T3.94,20.5Q3.48,21 2,21Zm0-4.5v-2q0.95,0 1.43-0.5T5.3,13.5T7.24,14t1.41,0.5q0.9,0 1.43-0.5T12,13.5T13.93,14t1.43,0.5T16.78,14t1.92-0.5T20.58,14T22,14.5v2q-1.47,0-1.94-0.5T18.7,15.5T17.31,16t-1.96,0.5q-1.43,0-1.94-0.5T12,15.5q-0.95,0-1.41,0.5T8.65,16.5T6.69,16T5.3,15.5T3.94,16Q3.48,16.5 2,16.5Zm4.9-5.1l3.33-3.32l-1-1Q8.4,6.25 7.48,5.88T5.2,5.5V3Q7.08,3 8.3,3.41T10.7,5l6.4,6.4q-0.43,0.28-0.82,0.44T15.35,12q-0.9,0-1.43-0.5T12,11t-1.92,0.5T8.65,12q-0.53,0-0.92-0.16Q7.33,11.68 6.9,11.4ZM18.48,3.74Q19.2,4.47 19.2,5.5q0,1.05-0.73,1.77T16.7,8T14.93,7.27T14.2,5.5q0-1.03 0.72-1.76T16.7,3t1.78,0.74Z"/></svg>
+                        <div class="services-card-texts">
+                            <p class="services-card-title">Pool & Recreation</p>
+                            <p class="services-card-desc">Unwind by the pool or enjoy our recreational facilities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="services-card">
+                    <img src="{{url_for('static',filename='Images/Services/service-5.jpg')}}" alt="service-5">
+                    <div class="services-card-text-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M2,19V17H22v2H2Zm1-3V15q0-3.2 1.96-5.65T10,6.25V6q0-0.82 0.59-1.41T12,4t1.41,0.59Q14,5.18 14,6V6.25q3.1,0.65 5.05,3.1T21,15v1H3Zm2.05-2h13.9q-0.35-2.6-2.32-4.3T12,8T7.39,9.7T5.05,14ZM12,14Z"/></svg>
+                        <div class="services-card-texts">
+                            <p class="services-card-title">Concierge Service</p>
+                            <p class="services-card-desc">Personalized assistance for a seamless stay.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hospitality-promise-container">
+            <div class="hospitality-promise-titles-container">
+                <div class="promise-title">OUR HOSPITALITY PROMISE</div>
+                <div class="promise-slogan">Committed to Excellence</div>
+                <div class="promise-desc">Because your satisfaction is out top priority.</div>
+            </div>
+            <div class="hospitality-promise-icons-container">
+                <div class="hospitality-promise-icon">
+                    <div class="hospitality-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,21L2,9L5,3H19l3,6L12,21ZM9.63,8h4.75l-1.5-3H11.13L9.63,8ZM11,16.68V10H5.45L11,16.68Zm2,0L18.55,10H13v6.68ZM16.6,8h2.65l-1.5-3H15.1l1.5,3ZM4.75,8H7.4L8.9,5H6.25L4.75,8Z"/></svg>
+                    </div>
+                    <div class="hospitality-icon-texts">
+                        <p class="promise-card-title">World-Class Amenities</p>
+                        <p class="promise-card-desc">Enjoy premium facilities for a luxurious stay.</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="hospitality-promise-icon">
+                    <div class="hospitality-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,23V21h7V20H15V12h4V11q0-2.9-2.05-4.95T12,4T7.05,6.05T5,11v1H9v8H5q-0.83,0-1.41-0.59T3,18V11Q3,9.15 3.71,7.51T5.65,4.65T8.51,2.71T12,2t3.49,0.71t2.86,1.94t1.94,2.86T21,11V21q0,0.82-0.59,1.41T19,23H12ZM5,18H7V14H5v4Zm12,0h2V14H17v4ZM5,14H7H5Zm12,0h2H17Z"/></svg>
+                    </div>
+                    <div class="hospitality-icon-texts">
+                        <p class="promise-card-title">24/7 Support</p>
+                        <p class="promise-card-desc">Our team is always here to assist you</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="hospitality-promise-icon">
+                    <div class="hospitality-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,22q-3.47-0.88-5.74-3.99T4,11.1V5l8-3l8,3v6.1q0,3.8-2.26,6.91T12,22Zm0-2.1q2.43-0.75 4.05-2.96T17.95,12H12V4.13L6,6.38V11.1q0,0.28 0,0.45Q6,11.73 6.05,12H12v7.9Z"/></svg>
+                    </div>
+                    <div class="hospitality-icon-texts">
+                        <p class="promise-card-title">Unmatched Safety</p>
+                        <p class="promise-card-desc">Your security is our priority.</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="hospitality-promise-icon">
+                    <div class="hospitality-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,21l-1.45-1.3q-2.53-2.27-4.18-3.92q-1.65-1.65-2.63-2.96Q2.78,11.5 2.39,10.4T2,8.15Q2,5.8 3.58,4.22T7.5,2.65q1.3,0 2.48,0.55T12,4.75q0.85-1 2.03-1.55T16.5,2.65q2.35,0 3.93,1.57T22,8.15q0,1.15-0.39,2.25t-1.36,2.41q-0.97,1.31-2.63,2.96q-1.65,1.65-4.17,3.92L12,21Zm0-2.7q2.4-2.15 3.95-3.69t2.45-2.67t1.25-2.03Q20,9.02 20,8.15q0-1.5-1-2.5t-2.5-1q-1.17,0-2.17,0.66q-1,0.66-1.38,1.69h-1.9Q10.68,5.97 9.68,5.31T7.5,4.65q-1.5,0-2.5,1T4,8.15Q4,9.02 4.35,9.91T5.6,11.94t2.45,2.67T12,18.3Zm0-6.83Z"/></svg>
+                    </div>
+                    <div class="hospitality-icon-texts">
+                        <p class="promise-card-title">Exceptional Service</p>
+                        <p class="promise-card-desc">Experience hospitality at its finest</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="experience-gallery">
+
+            <div class="experience-image experience-pool">
+                <img src="{{url_for('static',filename='Images/Services/service-image-1.jpg')}}" alt="Luxury resort swimming pool">
+            </div>
+
+            <div class="experience-message">
+                <h2>Experience<br>World Hotels</h2>
+
+                <div class="experience-divider"></div>
+
+                <a href="./hotels.html" class="experience-link">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        width="24" height="24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M7 17 17 7"/>
+                        <path d="M7 7h10v10"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="experience-side-images">
+
+                <div class="experience-image">
+                    <img src="{{url_for('static',filename='Images/Services/service-image-2.jpg')}}"
+                        alt="London city landmark">
+                </div>
+
+                <div class="experience-image">
+                    <img src="{{url_for('static',filename='Images/Services/service-image-3.jpg')}}"
+                        alt="Luxury hotel bedroom">
+                </div>
+            </div>
+        </section>
+
+    </main>
+{% endblock %}
