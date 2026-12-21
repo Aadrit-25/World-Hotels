@@ -1,0 +1,534 @@
+main{
+    display: grid;
+    gap: 4rem;
+}
+
+.services-banner{
+    display: grid;
+}
+
+.services-image-container{
+    width: 100%;
+    grid-area: 1/1;
+}
+
+.services-image-container img{
+    border-radius: 1.5rem;
+    filter: brightness(80%);
+    object-fit: cover;
+    width: 100%;
+}
+
+.services-image-texts{
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    grid-area: 1/1;
+    margin-left: 3rem;
+    place-content: center;
+    width: max-content;
+    z-index: 1;
+}
+
+.services-image-title{
+    letter-spacing: .3rem;
+}
+
+.services-image-slogan{
+    font-size: 4rem;
+    font-weight: lighter;
+    line-height: 5rem;
+}
+
+.services-image-desc{
+    line-height: 1.5rem;
+}
+
+.services-cards{
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+}
+
+.services-cards-title{
+    font-size: 2rem;
+    letter-spacing: .5rem;
+    margin-bottom: 5rem;
+    text-align: center;
+}
+
+.services-card {
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: 1s;
+}
+
+.services-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.services-card-text-container {
+    align-items: center;
+    background-color: var(--background-color);
+    border-radius: 50% 50% 0 0 / 20px 20px 0 0;
+    display: flex;
+    gap: .7rem;
+    margin-top: -22px;
+    padding: 0 1rem 1.2rem;
+    position: relative;
+}
+
+.services-card-text-container svg {
+    background-color: var(--primary-dark);
+    border: 4px solid var(--background-color);
+    border-radius: 50%;
+    box-sizing: content-box;
+    flex-shrink: 0;
+    height: 48px;
+    margin-top: -20px;
+    padding: 8px;
+    width: 48px;
+}
+
+.services-cards-texts {
+    flex: 1;
+    text-align: center;
+}
+
+.services-card-title {
+    color: var(--primary-dark);
+    font-size: 1.1rem;
+    margin-bottom: .5rem;
+}
+
+.services-card-desc {
+    color: var(--text-secondary);
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.services-card:hover{
+    box-shadow: 0 2px 2px 2px var(--shadow-color);
+    transform: translateY(-5px);
+}
+
+.hospitality-promise-container{
+    display: grid;
+    gap: 5rem;
+}
+
+.hospitality-promise-titles-container{
+    line-height: 3rem;
+    text-align: center;
+}
+
+.promise-title{
+    letter-spacing: .5rem;
+}
+
+.promise-slogan{
+    font-size: 3rem;
+    word-spacing: .5rem;
+}
+
+.promise-desc{
+    font-size: 1.2rem;
+}
+
+.hospitality-promise-icons-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0 7rem;
+}
+
+.hospitality-promise-container hr{
+    border: 1px solid var(--primary-dark);
+    height: 90%;
+}
+.hospitality-promise-icon svg{
+    fill: black;
+    height: 3rem;
+    width: auto;
+}
+
+
+.hospitality-promise-icon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.promise-card-title{
+    font-size: 1.5rem;
+}
+
+.promise-card-desc{
+    font-size: .9rem;
+}
+
+.experience-gallery {
+    display: grid;
+    grid-template-columns: 1.1fr .85fr 1.1fr;
+    gap: .5rem;
+    margin: 4rem 1.5rem;
+    height: 280px;
+}
+
+.experience-image {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.experience-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.experience-image:hover img {
+    transform: scale(1.05);
+}
+
+.experience-message {
+    align-items: center;
+    background-color: var(--primary-dark);
+    border-radius: 1rem;
+    color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+}
+
+.experience-message h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.5rem, 2.5vw, 2.3rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.experience-divider {
+    background-color: var(--accent-color);
+    height: 1px;
+    margin: 1.5rem 0;
+    width: 35%;
+}
+
+.experience-link {
+    align-items: center;
+    background-color: var(--background-color);
+    border-radius: 50%;
+    color: var(--primary-dark);
+    display: flex;
+    height: 42px;
+    justify-content: center;
+    text-decoration: none;
+    transition: background-color .3s ease;
+    width: 42px;
+}
+
+.experience-link:hover {
+    background-color: var(--accent-color);
+}
+
+.experience-side-images {
+    display: grid;
+    gap: .5rem;
+    grid-template-rows: 1fr 1fr;
+    min-height: 0;
+}
+
+.experience-side-images .experience-image {
+    min-height: 0;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    main {
+        gap: 3rem;
+    }
+
+    .services-image-container img {
+        height: 55vh;
+        min-height: 400px;
+    }
+
+    .services-image-texts {
+        margin-left: 2rem;
+    }
+
+    .services-image-slogan {
+        font-size: 3rem;
+        line-height: 3.8rem;
+    }
+
+    .services-cards-title {
+        font-size: 1.8rem;
+        margin-bottom: 3rem;
+    }
+
+    .services-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .services-card img {
+        height: 180px;
+    }
+
+    .services-card-text-container {
+        gap: .5rem;
+        padding: 0 .7rem 1rem;
+    }
+
+    .services-card-text-container svg {
+        height: 38px;
+        width: 38px;
+        padding: 7px;
+    }
+
+    .hospitality-promise-container {
+        gap: 3rem;
+    }
+
+    .promise-slogan {
+        font-size: 2.5rem;
+    }
+
+    .hospitality-promise-icons-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin: 0 2rem;
+    }
+
+    .hospitality-promise-container hr {
+        display: none;
+    }
+
+    .hospitality-promise-icon {
+        align-items: center;
+        gap: .5rem;
+    }
+
+    .promise-card-title {
+        font-size: 1.3rem;
+    }
+
+    .experience-gallery {
+        grid-template-columns: 1fr 1fr;
+        height: 300px;
+        margin: 2rem .5rem;
+    }
+
+    .experience-pool {
+        grid-row: span 2;
+    }
+
+    .experience-message {
+        min-height: 140px;
+    }
+
+    .experience-side-images {
+        display: none;
+    }
+
+    .experience-link {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+    }
+
+    .experience-link svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    main {
+        gap: 2.5rem;
+        margin: .5rem;
+    }
+
+    .services-image-container img {
+        border-radius: 1rem;
+        height: 55vh;
+        min-height: 350px;
+    }
+
+    .services-image-texts {
+        gap: .7rem;
+        margin: 1.2rem;
+        width: auto;
+    }
+
+    .services-image-title {
+        font-size: .9rem;
+        letter-spacing: .2rem;
+    }
+
+    .services-image-slogan {
+        font-size: 2rem;
+        line-height: 2.6rem;
+    }
+
+    .services-image-desc {
+        font-size: .85rem;
+        line-height: 1.4rem;
+    }
+
+    .services-image-desc br {
+        display: none;
+    }
+
+    .services-cards-title {
+        font-size: 1.5rem;
+        letter-spacing: .3rem;
+        margin-bottom: 2rem;
+    }
+
+    .services-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 0 .5rem;
+    }
+
+    .services-card img {
+        height: 210px;
+    }
+
+    .services-card-text-container {
+        gap: .6rem;
+        padding: 0 1rem 1rem;
+    }
+
+    .services-card-text-container svg {
+        height: 38px;
+        width: 38px;
+        padding: 7px;
+    }
+
+    .services-card-title {
+        font-size: 1rem;
+    }
+
+    .services-card-desc {
+        font-size: .85rem;
+    }
+
+    .hospitality-promise-container {
+        gap: 2rem;
+    }
+
+    .hospitality-promise-titles-container {
+        line-height: 2.2rem;
+    }
+
+    .promise-title {
+        font-size: .8rem;
+        letter-spacing: .2rem;
+    }
+
+    .promise-slogan {
+        font-size: 1.8rem;
+        line-height: 2.3rem;
+        word-spacing: normal;
+    }
+
+    .promise-desc {
+        font-size: .95rem;
+        line-height: 1.5rem;
+    }
+
+    .hospitality-promise-icons-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem 1rem;
+        margin: 0 .5rem;
+    }
+
+    .hospitality-promise-container hr {
+        display: none;
+    }
+
+    .hospitality-promise-icon {
+        align-items: center;
+        gap: .5rem;
+    }
+
+    .hospitality-promise-icon svg {
+        height: 2.5rem;
+    }
+
+    .promise-card-title {
+        font-size: 1rem;
+    }
+
+    .promise-card-desc {
+        font-size: .8rem;
+        line-height: 1.4rem;
+    }
+
+    .experience-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 180px 150px;
+        gap: .5rem;
+        height: auto;
+        margin: 1rem 0;
+    }
+
+    .experience-pool {
+        grid-column: 1 / -1;
+    }
+
+    .experience-message {
+        min-height: 150px;
+        padding: .7rem;
+    }
+
+    .experience-message h2 {
+        font-size: 1.5rem;
+    }
+
+    .experience-divider {
+        margin: .8rem 0;
+    }
+
+    .experience-link {
+        height: 35px;
+        width: 35px;
+    }
+
+    .experience-side-images {
+        display: grid;
+        grid-template-rows: 1fr;
+        min-height: 150px;
+    }
+
+    .experience-side-images .experience-image:first-child {
+        display: none;
+    }
+
+    .experience-link {
+        width: 35px;
+        height: 35px;
+        flex-shrink: 0;
+    }
+
+    .experience-link svg {
+        width: 17px;
+        height: 17px;
+    }
+}
