@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/base-form.css')}}">
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <div class="registration-form-title">
+                <div class="hotel-logo">
+                    <img src="{{url_for('static',filename='Images/Logo.svg')}}" alt="Hotel Logo">
+                </div>
+                <div class="hotel-name">World Hotels</div>
+                <div class="hotel-slogan">STAY - EXPLORE - RELAX</div>
+            </div>
+            <div class="registration-form-container">
+                <div class="form-image">
+                    <img src="{{url_for('static',filename='Images/registration-side-image.jpg')}}" alt="side-image">
+                </div>
+                {% block content %}
+
+                {% endblock %}
+            </div>
+        </div>
+    </main>
+</body>
+</html>
