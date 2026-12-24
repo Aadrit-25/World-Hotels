@@ -22,7 +22,7 @@
                 </div>
                 <p class="story-desc-1">Founded with a passion for travel and a commitment to excellence, World Hotels has grown into a trusted global brand. For years, we have been dedicated to providing unforgettable experiences, combining comfort, luxury, and exceptional service.</p>
                 <p class="story-desc-2">Whether you are travelling for business, exploring a new destination, or spending quality time with family, we aim to provide a welcoming experience that makes every stay memorable.</p>
-                <button type="submit" id="explore-button">
+                <button type="submit" id="explore-button" onclick="window.location.href = '{{url_for('hotels')}}'">
                     <p>Explore Hotels</p>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z"/></svg>
                 </button>
@@ -92,7 +92,7 @@
             <div class="location-desc-container">
                 <p class="location-desc-title">Our Locations</p>
                 <p class="location-desc">From bustling cities to peaceful getaway, World Hotels offers a wide selection of hotels across the United Kingdom. Explore iconic destinations like London, Manchester, Birmingham and more.</p>
-                <button type="submit" id="explore-hotels-button">
+                <button type="submit" id="explore-hotels-button" onclick="window.location.href = '{{url_for('hotels')}}'">
                     <p>Explore Our Hotels</p>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z"/></svg>
                 </button>
