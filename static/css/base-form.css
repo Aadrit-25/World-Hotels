@@ -1,0 +1,339 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --primary-color: #233D3A;
+    --primary-dark: #193126;
+    --primary-light: #354939;
+    --secondary-color: #898E7B;
+    --accent-color: #A9AD96;
+    --background-color: #FBFAF6;
+    --surface-color: #FFFFFF;
+    --secondary-background: #F5F5F2;
+    --text-color: #233D3A;
+    --text-secondary: #898E7B;
+    --text-light: #FFFFFF;
+    --border-color: #EAEAE4;
+    --shadow-color: rgba(35, 61, 58, 0.08);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.form-container {
+    width: fit-content;
+    margin: 2rem auto;
+}
+
+.registration-form-title {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    justify-content: center;
+}
+
+.hotel-logo {
+    width: 60px;
+}
+
+.hotel-logo img {
+    width: 100%;
+}
+
+.hotel-name {
+    font-size: 2rem;
+}
+
+.hotel-slogan {
+    letter-spacing: .2rem;
+}
+
+.registration-form-container {
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    display: flex;
+    gap: 0;
+    margin: 2rem auto;
+    overflow: hidden;
+    width: 850px;
+    max-width: 90vw;
+}
+
+.form-image {
+    flex: 0 0 40%;
+    min-width: 0;
+}
+
+.form-image img {
+    border-radius: 1rem 0 0 1rem;
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.registration-form-contents,
+.login-form-container {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 3rem;
+    text-align: center;
+}
+
+.registration-form-texts,
+.login-form-texts {
+    align-items: center;
+    color: var(--primary-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.registration-form-texts svg,
+.login-form-texts svg {
+    fill: var(--primary-light);
+    height: 4rem;
+    width: auto;
+}
+
+.form-title,
+.login-form-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.input-containers,
+.login-input-containers {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+}
+
+.input-container,
+.login-input-container {
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: .5rem;
+    display: flex;
+    gap: 1rem;
+    padding: .7rem 1rem;
+    width: 100%;
+    min-width: 0;
+}
+
+.input-container svg,
+.login-input-container svg {
+    fill: var(--primary-light);
+    height: 1.5rem;
+    width: 1.5rem;
+    flex-shrink: 0;
+}
+
+.input-container input,
+.login-input-container input {
+    background: transparent;
+    border: none;
+    font-size: 1rem;
+    min-width: 0;
+    padding: .1rem 2rem;
+    outline: none;
+    width: 100%;
+}
+
+.input-container:focus-within,
+.login-input-container:focus-within {
+    border-color: var(--accent-color);
+}
+
+.registration-form-contents button,
+.login-form-container button {
+    background-color: var(--primary-dark);
+    border: none;
+    border-radius: .7rem;
+    color: var(--text-light);
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 1.2rem;
+    padding: .8rem;
+    width: 100%;
+}
+
+.login-link {
+    color: var(--text-secondary);
+    font-size: .9rem;
+    margin-top: 1.5rem;
+}
+
+.login-link a {
+    color: var(--primary-dark);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.error-message {
+    color: #D93025;
+    font-size: 0.8rem;
+    text-align: left;
+    width: 100%;
+    min-height: 0;
+}
+
+.error-message:empty {
+    display: none;
+}
+
+.flash-message {
+    color: #d93025;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .form-container {
+        width: 100%;
+    }
+
+    .registration-form-container {
+        width: 90%;
+    }
+
+    .form-image {
+        flex: 0 0 35%;
+    }
+
+    .registration-form-contents,
+    .login-form-container {
+        padding: 2rem;
+    }
+
+    .hotel-name {
+        font-size: 1.7rem;
+    }
+
+    .hotel-slogan {
+        font-size: .8rem;
+        letter-spacing: .15rem;
+    }
+
+    .form-title,
+    .login-form-title {
+        font-size: 1.6rem;
+    }
+
+    .registration-form-texts svg,
+    .login-form-texts svg {
+        height: 3.5rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    .form-container {
+        margin: 1.5rem auto;
+        width: 100%;
+    }
+
+    .hotel-logo {
+        width: 45px;
+    }
+
+    .hotel-name {
+        font-size: 1.6rem;
+    }
+
+    .hotel-slogan {
+        font-size: .7rem;
+        letter-spacing: .15rem;
+    }
+
+    .registration-form-container {
+        align-items: center;
+        flex-direction: column;
+        margin: 1.5rem auto;
+        max-width: 92%;
+        width: 450px;
+    }
+
+    .form-image {
+        flex: none;
+        height: 180px;
+        width: 100%;
+    }
+
+    .form-image img {
+        border-radius: 1rem 1rem 0 0;
+    }
+
+    .registration-form-contents,
+    .login-form-container {
+        padding: 2rem 1.5rem;
+        width: 100%;
+    }
+
+    .registration-form-texts,
+    .login-form-texts {
+        gap: .7rem;
+        margin-bottom: 1rem;
+    }
+
+    .registration-form-texts svg,
+    .login-form-texts svg {
+        height: 3rem;
+    }
+
+    .form-title,
+    .login-form-title {
+        font-size: 1.5rem;
+    }
+
+    .input-containers,
+    .login-input-containers {
+        gap: 1rem;
+    }
+
+    .input-container,
+    .login-input-container {
+        padding: .7rem;
+    }
+
+    .input-container input,
+    .login-input-container input {
+        font-size: .9rem;
+    }
+
+    .registration-form-contents button,
+    .login-form-container button {
+        width: 100%;
+    }
+
+    .login-link {
+        font-size: .85rem;
+    }
+}
