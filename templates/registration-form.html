@@ -1,0 +1,60 @@
+{% extends 'base-form.html' %}
+
+{% block content %}
+    <div class="registration-form-contents">
+        <div class="registration-form-texts">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.22,13.7V10.65H15.17V9h3.05V5.95h1.65V9h3.05v1.65H19.88V13.7H18.22ZM6.48,10.06Q5.45,9.03 5.45,7.53T6.48,5.01T9,3.98t2.52,1.03t1.03,2.52t-1.03,2.52T9,11.08T6.48,10.06ZM1.25,20.14V17.72q0-0.79 0.41-1.45t1.12-1q1.52-0.75 3.08-1.13T9,13.77t3.14,0.38t3.08,1.13q0.71,0.35 1.12,1t0.41,1.45v2.42H1.25Z"/></svg>
+            <div class="form-title">Create an Account</div>
+        </div>
+        <form action="{{url_for('signup')}}" method="post" id="registration-form">
+            <div class="input-containers">
+                <div class="input-container">
+                    <label for="username">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.18,10.83Q8,9.65 8,8T9.18,5.18T12,4t2.83,1.18T16,8t-1.17,2.82T12,12T9.18,10.83ZM4,20V17.2q0-0.85 0.44-1.56q0.44-0.71 1.16-1.09q1.55-0.78 3.15-1.16T12,13t3.25,0.39t3.15,1.16q0.72,0.38 1.16,1.09T20,17.2V20H4Zm2-2H18V17.2q0-0.27-0.14-0.5q-0.14-0.22-0.36-0.35q-1.35-0.68-2.72-1.01T12,15T9.23,15.34T6.5,16.35Q6.28,16.48 6.14,16.7Q6,16.93 6,17.2V18Zm7.41-8.59Q14,8.82 14,8T13.41,6.59T12,6T10.59,6.59Q10,7.18 10,8t0.59,1.41T12,10t1.41-0.59ZM12,8Zm0,10Z"/></svg>
+                    </label>
+                    <input type="text" id="username" name="username" placeholder="Username">
+                </div>
+                {% if duplicated_user_error %}
+                    <p class="flash-message">{{ duplicated_user_error }}</p>
+                {% endif %}
+                <span class="error-message" id="username-error"></span>
+
+                <div class="input-container">
+                    <label for="email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm8-7L4,8V18H20V8l-8,5Zm0-2l8-5H4l8,5ZM4,8V6V8V18V8Z"/></svg>
+                    </label>
+                    <input type="email" name="email" id="email" placeholder="Email Address">
+                </div>
+                <span class="error-message" id="email-error"></span>
+
+                <div class="input-container">
+                    <label for="phone-number">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.95,21q-3.13,0-6.18-1.36T8.23,15.78q-2.5-2.5-3.86-5.55T3,4.05Q3,3.6 3.3,3.3T4.05,3H8.1Q8.45,3 8.73,3.24T9.05,3.8L9.7,7.3Q9.75,7.7 9.68,7.97T9.4,8.45L6.98,10.9q0.5,0.93 1.19,1.79t1.51,1.66q0.78,0.78 1.63,1.44T13.1,17l2.35-2.35q0.22-0.23 0.59-0.34t0.71-0.06l3.45,0.7q0.35,0.1 0.57,0.36T21,15.9v4.05q0,0.45-0.3,0.75T19.95,21ZM6.03,9L7.68,7.35L7.25,5H5.03Q5.15,6.02 5.38,7.02T6.03,9Zm8.95,8.95q0.97,0.43 1.99,0.68T19,18.95v-2.2l-2.35-0.48l-1.68,1.68ZM6.03,9Zm8.95,8.95Z"/></svg>
+                    </label>
+                    <input type="number" name="phone-number" id="phone-number" placeholder="Phone Number">
+                </div>
+                <span class="error-message" id="phone-number-error"></span>
+
+                <div class="input-container">
+                    <label for="password">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6,22q-0.82,0-1.41-0.59T4,20V10Q4,9.17 4.59,8.59T6,8H7V6Q7,3.92 8.46,2.46T12,1t3.54,1.46T17,6V8h1q0.82,0 1.41,0.59T20,10V20q0,0.82-0.59,1.41T18,22H6Zm0-2H18V10H6V20Zm7.41-3.59Q14,15.83 14,15t-0.59-1.41T12,13t-1.41,0.59Q10,14.18 10,15t0.59,1.41T12,17t1.41-0.59ZM9,8h6V6q0-1.25-0.88-2.13T12,3T9.88,3.88T9,6V8ZM6,20V10V20Z"/></svg>
+                    </label>
+                    <input type="password" name="password" id="password" placeholder="Password">
+                </div>
+                <span class="error-message" id="password-error"></span>
+
+                <div class="input-container">
+                    <label for="re-password">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6,22q-0.82,0-1.41-0.59T4,20V10Q4,9.17 4.59,8.59T6,8H7V6Q7,3.92 8.46,2.46T12,1t3.54,1.46T17,6V8h1q0.82,0 1.41,0.59T20,10V20q0,0.82-0.59,1.41T18,22H6Zm0-2H18V10H6V20Zm7.41-3.59Q14,15.83 14,15t-0.59-1.41T12,13t-1.41,0.59Q10,14.18 10,15t0.59,1.41T12,17t1.41-0.59ZM9,8h6V6q0-1.25-0.88-2.13T12,3T9.88,3.88T9,6V8ZM6,20V10V20Z"/></svg>
+                    </label>
+                    <input type="password" name="re-password" id="re-password" placeholder="Confirm Password">
+                </div>
+                <span class="error-message" id="re-password-error"></span>
+
+                <button type="submit">Sign Up</button>            
+            </div>
+        </form>
+        <p class="login-link">Already have an account? <a href="{{url_for('login')}}">Log In</a></p>
+    </div>
+    <script src="{{url_for('static',filename='JS/registration-form.js')}}"></script>
+{% endblock %}
