@@ -1,0 +1,99 @@
+{% extends 'Customer_dashboard/customer_dashboard_base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{url_for('static',filename='css/Customer_Dashboard_CSS/update_profile_form.css')}}">
+    <main class="content">
+        <div class="update-profile-container">
+            <div class="update-profile-title">
+                <img src="{{url_for('static',filename='Images/services.png')}}" alt="Update Profile Image">
+                <div class="update-profile-text">
+                    <p id="update-title">Update Profile</p>
+                    <p id="update-title-desc">Keep your information up to Date</p>
+                </div>
+            </div>
+            <div class="update-profile-content">
+                <div class="profile-picture-container">
+                    <div class="image-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.13,10.22Q7.95,9.04 7.95,7.34T9.13,4.47T12,3.29t2.87,1.18t1.18,2.87t-1.18,2.87T12,11.39T9.13,10.22ZM3.75,20.83v-3q0-0.91 0.45-1.65t1.22-1.12q1.58-0.8 3.24-1.2T12,13.46t3.34,0.4t3.24,1.2q0.77,0.39 1.22,1.12q0.45,0.74 0.45,1.65v3H3.75Z"/></svg>
+                    </div>
+                    <div class="profile-username">
+                        <h2>{{customer_details.username}}</h2>
+                        {{customer_details.role_name}}
+                    </div>
+                    <div class="profile-creation-date">
+                        <p>Created At</p>
+                        <p class="created-date">{{customer_details.created_at.strftime('%Y-%m-%d')}}</p>
+                    </div>
+                </div>
+                <form action="{{url_for('update_profile')}}" method="post" class="profile-content-container">
+                    <div class="personal-information-container">
+                        <div class="personal-information-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.13,10.22Q7.95,9.04 7.95,7.34T9.13,4.47T12,3.29t2.87,1.18t1.18,2.87t-1.18,2.87T12,11.39T9.13,10.22ZM3.75,20.83v-3q0-0.91 0.45-1.65t1.22-1.12q1.58-0.8 3.24-1.2T12,13.46t3.34,0.4t3.24,1.2q0.77,0.39 1.22,1.12q0.45,0.74 0.45,1.65v3H3.75Z"/></svg>
+                            Personal Information
+                        </div>
+                        <div class="personal-information-form">
+                            <div class="form-input-container">
+                                <label for="profile-username">Username</label>
+                                <input type="text" name="profile-username" id="profile-username" placeholder="{{customer_details.username}}">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="email">Email Address</label>
+                                <input type="email" name="email" id="email" placeholder="{{customer_details.email}}">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="phone-number">Phone number</label>
+                                <input type="number" name="phone-number" id="phone-number" value="{{customer_details.phone}}">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="role">Role</label>
+                                <select name="role" id="role" disabled="disabled">
+                                    <option value="customer">Customer</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="change-information-container">
+                        <div class="change-information-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6,22q-0.82,0-1.41-0.59T4,20V10Q4,9.17 4.59,8.59T6,8H7V6Q7,3.92 8.46,2.46T12,1t3.54,1.46T17,6V8h1q0.82,0 1.41,0.59T20,10V20q0,0.82-0.59,1.41T18,22H6Zm0-2H18V10H6V20Zm7.41-3.59Q14,15.83 14,15t-0.59-1.41T12,13t-1.41,0.59Q10,14.18 10,15t0.59,1.41T12,17t1.41-0.59ZM9,8h6V6q0-1.25-0.88-2.13T12,3T9.88,3.88T9,6V8ZM6,20V10V20Z"/></svg>
+                            Change Information
+                        </div>
+                        <div class="change-information-form">
+                            <div class="form-input-container">
+                                <label for="current-password">Current Password</label>
+                                <input type="password" name="current-password" id="current-password" placeholder="Enter current password">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="new-password">New Password</label>
+                                <input type="password" name="new-password" id="new-password" placeholder="Enter new password">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="confirm-new-password">Confirm New Password</label>
+                                <input type="password" name="confirm-new-password" id="confirm-new-password" placeholder="Confirm new password">
+                            </div>
+                            <div class="form-input-container">
+                                <label for="new-phone-number">New Phone Number</label>
+                                <input type="number" name="new-phone-number" id="new-phone-number" placeholder="Enter new phone number">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="buttons-container">
+                        <button type="reset" id="reset-button">Cancel</button>
+                        <button type="submit" id="submit-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21,7V19q0,0.82-0.59,1.41T19,21H5q-0.83,0-1.41-0.59T3,19V5Q3,4.17 3.59,3.59T5,3H17l4,4ZM14.13,17.13Q15,16.25 15,15t-0.88-2.13T12,12T9.88,12.88T9,15t0.88,2.13T12,18t2.13-0.88ZM6,10h9V6H6v4Z"/></svg>
+                            Update Profile
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <div class="flash-messages">
+                    {% for message in messages %}
+                        <p>{{ message }}</p>
+                    {% endfor %}
+                </div>
+            {% endif %} 
+        {% endwith %}
+    </main>
+{% endblock %}
