@@ -1,0 +1,49 @@
+{% extends 'Customer_Dashboard/customer_dashboard_base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{url_for('static',filename='css/Customer_Dashboard_CSS/customer_dashboard_base.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='css/Customer_Dashboard_CSS/community.css')}}">
+    <main class="content">
+        <div class="our-community-title-container">
+            <div class="community-title">OUR COMMUNITY</div>
+            <div class="community-desc">Explore, share and be inspired by fellow travellers.</div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,17.5q1.88,0 3.19-1.31T16.5,13T15.19,9.81T12,8.5T8.81,9.81T7.5,13t1.31,3.19T12,17.5Zm0-2q-1.05,0-1.77-0.72T9.5,13t0.73-1.78T12,10.5t1.78,0.72T14.5,13t-0.72,1.78T12,15.5ZM4,21q-0.82,0-1.41-0.59T2,19V7Q2,6.18 2.59,5.59T4,5H7.15L9,3h6l1.85,2H20q0.83,0 1.41,0.59Q22,6.18 22,7V19q0,0.82-0.59,1.41T20,21H4Z"/></svg>
+        </div>
+        <div class="our-community-image-container">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-1.jpg')}}" alt="image-1">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-2.jpg')}}" alt="image-2">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-3.jpg')}}" alt="image-3">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-11.jpg')}}" alt="image-11">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-5.jpg')}}" alt="image-5">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-6.jpg')}}" alt="image-6">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-7.jpg')}}" alt="image-7">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-8.jpg')}}" alt="image-8">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-9.jpg')}}" alt="image-9">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-10.jpg')}}" alt="image-10">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/image-4.jpg')}}" alt="image-4">
+        </div>
+
+        <div class="travel-tips-container">
+            <img src="{{url_for('static',filename='Images/Community-Gallery/travel-tips-banner.png')}}" alt="">
+            <div class="travel-tips-content">
+                <div class="travel-tips-title">Travel Tips</div>
+                <div class="travel-tips-slogan">Make the Most of Your Next Trip</div>
+                <div class="travel-tips-desc">Planning ahead can turn a good trip into a great one. Here are a few simple tips to help you enjoy your stay to the fullest.</div>
+                <div class="travel-tips-points">
+                    <div class="travel-tip-list">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.6,16.6l7.05-7.05l-1.4-1.4L10.6,13.8L7.75,10.95l-1.4,1.4L10.6,16.6ZM12,22q-2.07,0-3.9-0.79q-1.82-0.79-3.17-2.14Q3.58,17.73 2.79,15.9T2,12Q2,9.92 2.79,8.1Q3.58,6.27 4.93,4.93Q6.28,3.57 8.1,2.79Q9.93,2 12,2t3.9,0.79t3.17,2.14q1.35,1.35 2.14,3.17Q22,9.92 22,12t-0.79,3.9t-2.14,3.17q-1.35,1.35-3.17,2.14T12,22Z"/></svg>
+                        Book early for the best rates and room availability.
+                    </div>
+                    <div class="travel-tip-list">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.6,16.6l7.05-7.05l-1.4-1.4L10.6,13.8L7.75,10.95l-1.4,1.4L10.6,16.6ZM12,22q-2.07,0-3.9-0.79q-1.82-0.79-3.17-2.14Q3.58,17.73 2.79,15.9T2,12Q2,9.92 2.79,8.1Q3.58,6.27 4.93,4.93Q6.28,3.57 8.1,2.79Q9.93,2 12,2t3.9,0.79t3.17,2.14q1.35,1.35 2.14,3.17Q22,9.92 22,12t-0.79,3.9t-2.14,3.17q-1.35,1.35-3.17,2.14T12,22Z"/></svg>
+                        Explore local attractions and hidden gems.
+                    </div>
+                    <div class="travel-tip-list">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.6,16.6l7.05-7.05l-1.4-1.4L10.6,13.8L7.75,10.95l-1.4,1.4L10.6,16.6ZM12,22q-2.07,0-3.9-0.79q-1.82-0.79-3.17-2.14Q3.58,17.73 2.79,15.9T2,12Q2,9.92 2.79,8.1Q3.58,6.27 4.93,4.93Q6.28,3.57 8.1,2.79Q9.93,2 12,2t3.9,0.79t3.17,2.14q1.35,1.35 2.14,3.17Q22,9.92 22,12t-0.79,3.9t-2.14,3.17q-1.35,1.35-3.17,2.14T12,22Z"/></svg>
+                        Don't forget to check out hotel amenities and services.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+{% endblock %}
