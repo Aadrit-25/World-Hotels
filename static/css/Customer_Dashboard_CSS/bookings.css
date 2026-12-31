@@ -1,0 +1,356 @@
+.bookings-title-container{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+}
+
+.hotel-name{
+    font-size: 1.2rem;
+    letter-spacing: .1rem;
+}
+
+.hotel-slogan{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3.5rem;
+    font-weight: 550;
+}
+
+.hotel-desc{
+    font-size: 1rem;
+    font-style: italic;
+    letter-spacing: .05rem;
+}
+
+.bookings-banner-container{
+    display: grid;
+    height: 30vh;
+    min-height: 220px;
+}
+
+.bookings-banner-container img{
+    border-radius: 1.5rem;
+    filter: brightness(70%);
+    grid-area: 1/1;
+    height: 30vh;
+    object-fit: cover;
+    width: 100%;
+}
+
+.booking-banner-text{
+    color: var(--text-light);
+    display: flex;
+    font-size: 1rem;
+    flex-direction: column;
+    gap: 1rem;
+    grid-area: 1/1;
+    margin-left: 2rem;
+    place-content: center;
+    z-index: 1;
+}
+
+.banner-title{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.create-booking-button{
+    align-items: center;
+    background-color: var(--surface-color);
+    border-radius: 3rem;
+    color: var(--text-color);
+    display: flex;
+    gap: .5rem;
+    padding: .5rem 1.5rem;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.create-booking-button svg{
+    height: 1.1rem;
+    width: auto;
+}
+
+.booking-history-title{
+    align-items: center;
+    border-bottom: 1px solid var(--accent-color);
+    display: flex;
+    font-size: 1.5rem;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+.booking-history-content{
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: .7rem .9rem;
+}
+
+.booking-history-card{
+    align-items: center;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 4fr 2.5fr 1fr 1.5fr;
+}
+
+.hotel-image-and-name-container{
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+    gap: 1.5rem;
+    min-width: 0;
+}
+
+.hotel-image-container{
+    flex-shrink: 0;
+    width: 50%;
+}
+
+.hotel-image-container img{
+    border-radius: .5rem;
+    height: auto;
+    width: 100%;
+}
+
+.booked-hotel-duration{
+    align-items: center;
+    display: flex;
+    font-size: .9rem;
+    gap: 1rem;
+}
+
+.booking-history-title svg{
+    height: 2rem;
+    width: auto;
+}
+
+.booked-hotel-status{
+    background-color: var(--secondary-background);
+    border-radius: 2rem;
+    font-size: .9rem;
+    padding: .3rem;
+    text-align: center;
+}
+
+.view-booked-hotel-details{
+    align-items: center;
+    border: 1px solid var(--primary-dark);
+    border-radius: 2rem;
+    color: var(--primary-dark);
+    display: flex;
+    font-size: .9rem;
+    gap: .5rem;
+    justify-content: center;
+    padding: .3rem .7rem;
+    text-decoration: none;
+}
+
+.view-booked-hotel-details svg{
+    height: 1.5rem;
+    width: auto;
+}
+
+.booking-history-title a{
+    margin-right: 1.2rem
+}
+
+.booked-hotel-duration svg{
+    height: 1.5rem;
+    width: auto;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1024px){
+
+    .bookings-title-container{
+        margin-top: 1rem;
+    }
+
+    .hotel-slogan{
+        font-size: 2.8rem;
+    }
+
+    .hotel-desc{
+        font-size: .9rem;
+    }
+
+    .bookings-banner-container{
+        height: 25vh;
+        min-height: 200px;
+    }
+
+    .bookings-banner-container img{
+        height: 25vh;
+        min-height: 200px;
+    }
+
+    .booking-banner-text{
+        gap: .7rem;
+        margin-left: 1.5rem;
+    }
+
+    .banner-title{
+        font-size: 1.6rem;
+    }
+
+    .booking-history-content{
+        gap: 1rem;
+    }
+
+    .booking-history-card{
+        gap: 1rem;
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+        padding: .5rem;
+    }
+
+    .hotel-image-and-name-container{
+        gap: .8rem;
+    }
+
+    .hotel-image-container{
+        flex-shrink: 0;
+        width: 35%;
+    }
+
+    .booked-hotel-name{
+        font-size: .9rem;
+    }
+
+    .booked-hotel-duration{
+        font-size: .8rem;
+        gap: .5rem;
+    }
+
+    .booked-hotel-status{
+        justify-self: start;
+    }
+
+    .view-booked-hotel-details{
+        justify-self: start;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px){
+
+    .bookings-title-container{
+        gap: .4rem;
+    }
+
+    .hotel-name{
+        font-size: 1rem;
+    }
+
+    .hotel-slogan{
+        font-size: 2rem;
+    }
+
+    .hotel-desc{
+        font-size: .8rem;
+        line-height: 1.4;
+    }
+
+    .bookings-banner-container{
+        height: 22vh;
+        min-height: 170px;
+    }
+
+    .bookings-banner-container img{
+        height: 22vh;
+        min-height: 170px;
+    }
+
+    .booking-banner-text{
+        gap: .6rem;
+        margin-left: 1rem;
+    }
+
+    .banner-title{
+        font-size: 1.3rem;
+    }
+
+    .booking-banner-text{
+        font-size: .8rem;
+    }
+
+    .create-booking-button{
+        padding: .5rem 1rem;
+    }
+
+    .booking-history-title{
+        font-size: 1.2rem;
+        gap: .6rem;
+        margin-bottom: 1rem;
+    }
+
+    .booking-history-title svg{
+        height: 1.5rem;
+    }
+
+    .booking-history-content{
+        gap: 1rem;
+        padding: .6rem;
+    }
+
+    .booking-history-card{
+        align-items: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: .8rem;
+        padding: .5rem;
+    }
+
+    .hotel-image-and-name-container{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: .8rem;
+        width: 100%;
+    }
+
+    .hotel-image-container{
+        flex-shrink: 0;
+        height: 150px;
+        width: 100%;
+    }
+
+    .hotel-image-container img{
+        border-radius: .5rem;
+        height: 100%;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .booked-hotel-name{
+        font-size: .85rem;
+        width: 100%;
+    }
+
+    .booked-hotel-duration{
+        font-size: .8rem;
+        gap: .5rem;
+    }
+
+    .booked-hotel-duration svg{
+        flex-shrink: 0;
+        height: 1.2rem;
+    }
+
+    .booked-hotel-status{
+        align-self: flex-start;
+        font-size: .8rem;
+    }
+
+    .view-booked-hotel-details{
+        align-self: flex-start;
+        font-size: .8rem;
+    }
+
+    .view-booked-hotel-details svg{
+        height: 1.2rem;
+    }
+}
