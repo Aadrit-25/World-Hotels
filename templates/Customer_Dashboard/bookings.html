@@ -1,0 +1,59 @@
+{% extends 'Customer_Dashboard/customer_dashboard_base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{url_for('static',filename='css/Customer_Dashboard_CSS/bookings.css')}}">
+    <main class="content">
+        <div class="bookings-title-container">
+            <div class="hotel-name">WORLD HOTELS</div>
+            <div class="hotel-slogan">My Bookings</div>
+            <div class="hotel-desc">Manage your hotel bookings and plan your next stay.</div>
+        </div>
+        <div class="bookings-banner-container">
+            <img src="{{url_for('static',filename='Images/Bookings/bookings-banner.png')}}" alt="">
+            <div class="booking-banner-text">
+                <div class="banner-title">Your Next Stay Awaits</div>
+                <div class="banner-desc">Book your dream getaway with World Hotels.</div>
+                <a href="{{url_for('booking_form')}}" class="create-booking-button">
+                    Create Booking
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z"/></svg>
+                </a>
+            </div>
+        </div>
+        <section class="booking-history-container">
+            <div class="booking-history-title">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="black"><path d="M4,21q-0.82,0-1.41-0.59T2,19V8Q2,7.18 2.59,6.59T4,6H8V4Q8,3.17 8.59,2.59T10,2h4q0.83,0 1.41,0.59T16,4V6h4q0.83,0 1.41,0.59Q22,7.18 22,8V19q0,0.82-0.59,1.41T20,21H4ZM10,6h4V4H10V6Z"/></svg>
+                Recent Bookings
+            </div>
+            <div class="booking-history-content">
+                {% if recent_bookings %}
+                    {% for recent_booking in recent_bookings%}
+                        <div class="booking-history-card">
+                            <div class="hotel-image-and-name-container">
+                                <div class="hotel-image-container">
+                                    <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-London.jpg')}}" alt="">
+                                </div>
+                                <div class="booked-hotel-name">
+                                    {{recent_booking.hotel_name}}
+                                </div>
+                            </div>
+                            
+                            <div class="booked-hotel-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.16,22.25q-1.03,0-1.74-0.72T2.7,19.79V6.11q0-1.03 0.72-1.74T5.16,3.65H5.74V1.63H7.93V3.65h8.18V1.63h2.15V3.65h0.58q1.03,0 1.74,0.72T21.3,6.11v5.98l-2.15,2.15V9.81H4.85v9.98q0,0.12 0.1,0.21t0.21,0.1h5.72l2.16,2.15H5.16ZM4.85,7.66h14.3V6.11q0-0.12-0.1-0.21T18.84,5.8H5.16q-0.12,0-0.21,0.1T4.85,6.11V7.66Zm0,0V6.11q0-0.13 0-0.22t0-0.09t0,0.09t0,0.22V7.66ZM16.69,22.8l-3.67-3.66l1.5-1.5l2.18,2.18l4.35-4.38l1.53,1.49L16.69,22.8Z"/></svg>
+                                {{recent_booking.check_in.strftime('%d %b, %Y')}} - {{recent_booking.check_out.strftime('%d %b, %Y')}}
+                            </div>
+                            <div class="booked-hotel-status">
+                                {{recent_booking.booking_status}}
+                            </div>
+                            <a href="" class="view-booked-hotel-details">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.13,13.1H3.7V10.95H16.13l-5.7-5.7L11.98,3.7l8.32,8.32L12.03,20.3l-1.54-1.55l5.65-5.65Z"/></svg>
+                            </a>
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <p>No Recent Bookings.</p>
+                {% endif %}
+            </div>
+        </section>
+    </main>
+{% endblock %}

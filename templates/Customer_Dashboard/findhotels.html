@@ -1,0 +1,171 @@
+{% extends 'Customer_Dashboard/customer_dashboard_base.html' %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{url_for('static',filename='css/Customer_Dashboard_CSS/findhotels.css')}}">
+
+    <main class="content">
+        <div class="find-hotels-title-container">
+            <div class="hotel-name">WORLD HOTELS</div>
+            <div class="hotel-slogan">Find Your Next Stay</div>
+            <div class="hotel-desc">Luxury, comfort and unforgettable experiences.</div>
+        </div>
+
+        <div class="find-hotels-form-container">
+            <div class="find-hotels-form">
+                <div class="find-hotels-title">
+                    <div class="find-hotels-svg">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="white"><path d="M5,22q-0.83,0-1.41-0.59T3,20V6Q3,5.18 3.59,4.59T5,4H6V2H8V4h8V2h2V4h1q0.83,0 1.41,0.59Q21,5.18 21,6v4.67q0,0.43-0.29,0.71T20,11.68t-0.71-0.29T19,10.68V10H5V20h5.8q0.43,0 0.71,0.29T11.8,21t-0.29,0.71T10.8,22H5Zm9.46-0.46Q13,20.08 13,18t1.46-3.54T18,13t3.54,1.46T23,18t-1.46,3.54T18,23q-2.07,0-3.54-1.46Zm5.21-1.16l0.7-0.7L18.5,17.8V15h-1v3.2l2.18,2.18Z"/></svg>
+                    </div>
+                    <div class="find-hotels-text">
+                        <p>Book Your Stay</p>
+                        Fill in the details to reserve your room.
+                    </div>
+                </div>
+
+                <form action="{{url_for('find_hotels')}}" method="post" class="hotel-form">
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.28,11.34q0.53-0.53 0.53-1.28T13.28,8.78T12,8.25T10.72,8.78t-0.53,1.28t0.53,1.28T12,11.87t1.28-0.53ZM12,21.51q-3.77-3.27-5.66-6.09T4.45,10.25q0-3.46 2.24-5.6T12,2.5t5.31,2.14t2.24,5.6q0,2.36-1.89,5.17T12,21.51Z"/></svg>
+                        <div class="input-container">
+                            <label for="City">Destination</label>
+                            <select name="City" id="City" required>
+                                <option value="">Select City</option>
+                                {% for city in cities %}
+                                <option value="{{city.city_id}}">{{city.city_name}}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.31,21.5q-0.76,0-1.28-0.52T3.5,19.69V6.31q0-0.76 0.52-1.28T5.31,4.5H6.69V2.38H8.23V4.5h7.58V2.38h1.5V4.5h1.38q0.76,0 1.28,0.52T20.5,6.31v6.48L19,14.29V10.31H5v9.38q0,0.12 0.1,0.21T5.31,20h6.07l1.51,1.5H5.31ZM16.51,22l-3.15-3.14l1.05-1.05l2.08,2.08l4.15-4.15L21.7,16.8L16.51,22Z"/></svg>
+                        <div class="input-container">
+                            <label for="Check-In">Check-In</label>
+                            <input type="date" name="Check-In" id="Check-In" required>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.37,13.68q-0.26-0.26-0.26-0.63t0.26-0.63T8,12.17t0.63,0.26t0.26,0.63T8.63,13.68T8,13.94T7.37,13.68Zm4,0q-0.26-0.26-0.26-0.63t0.26-0.63T12,12.17t0.63,0.26t0.26,0.63T12.63,13.68T12,13.94t-0.63-0.26Zm4,0q-0.26-0.26-0.26-0.63t0.26-0.63T16,12.17t0.63,0.26t0.26,0.63T16.63,13.68T16,13.94t-0.63-0.26ZM5.31,21.5q-0.76,0-1.28-0.52T3.5,19.69V6.31q0-0.76 0.52-1.28T5.31,4.5H6.69V2.38H8.23V4.5h7.58V2.38h1.5V4.5h1.38q0.76,0 1.28,0.52T20.5,6.31V19.69q0,0.76-0.52,1.28T18.69,21.5H5.31Zm0-1.5H18.69q0.12 0 0.21-0.1T19,19.69V10.31H5v9.38q0,0.12 0.1,0.21T5.31,20Z"/></svg>
+                        <div class="input-container">
+                            <label for="Check-Out">Check-Out</label>
+                            <input type="date" name="Check-Out" id="Check-Out" required>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M1.8,19.31V17.08q0-0.77 0.4-1.38t1.07-0.94q1.42-0.7 2.87-1.08T9.3,13.31t3.17,0.38t2.87,1.08Q16,15.1 16.4,15.7t0.4,1.38v2.22H1.8Zm17,0V16.96q0-0.98-0.48-1.88t-1.37-1.53q1.01,0.15 1.91,0.46t1.72,0.74q0.77,0.41 1.2,0.97t0.42,1.23v2.35H18.8ZM6.82,10.67Q5.8,9.64 5.8,8.19T6.82,5.72T9.3,4.69t2.47,1.03T12.8,8.19t-1.03,2.47T9.3,11.69T6.82,10.67Zm10.08,0q-1.03,1.03-2.47,1.03q-0.17,0-0.43-0.04t-0.43-0.08q0.59-0.71 0.91-1.58t0.32-1.8T14.47,6.4t-0.9-1.58Q13.79,4.74 14,4.72t0.43-0.02q1.45,0 2.47,1.03t1.03,2.47t-1.03,2.47Z"/></svg>
+                        <div class="input-container">
+                            <label for="Guests">Guests</label>
+                            <select name="Guests" id="Guests" required>
+                                <option value="">Number of Guests</option>
+                                {% for guest in guest_count %}
+                                <option value="{{guest.max_guests}}">{{guest.max_guests}}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v10h14V7H5zm2 2h3v3H7V9zm5 0h5v1h-5V9zm0 2h5v1h-5v-1z"/></svg>
+                        <div class="input-container">
+                            <label for="Number-Rooms">Number of Rooms</label>
+                            <select name="Number-Rooms" id="Number-Rooms" required>
+                                <option value="">Select Number of Rooms</option>
+                                <option value="1">1 Room</option>
+                                <option value="2">2 Rooms</option>
+                                <option value="3">3 Rooms</option>
+                                <option value="4">4 Rooms</option>
+                                <option value="5">5 Rooms</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M1.5,18.5V4.5H3V14h8.25V6.5H19q1.44 0 2.47 1.03T22.5 10v8.5H21v-3H3v3H1.5Zm3.69-6.69Q4.44 11.07 4.44 10T5.19 8.19T7 7.44T8.81 8.19T9.56 10T8.81 11.81T7 12.56T5.19 11.81Z"/></svg>
+                        <div class="input-container">
+                            <label for="Room-Type">Room Type</label>
+                            <select name="Room-Type" id="Room-Type" required>
+                                <option value="">Select Room Type</option>
+                                {% for room_type in room_types %}
+                                <option value="{{room_type.room_type_id}}">{{room_type.room_type_name}}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-and-svg-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14,13q-1.25,0-2.13-0.88T11,10t0.88-2.13T14,7t2.13,0.88T17,10t-0.88,2.13T14,13ZM7,16q-0.82 0-1.41-0.59T5 14V6Q5 5.18 5.59 4.59T7 4H21q0.83 0 1.41 0.59Q23 5.18 23 6v8q0 0.82-0.59 1.41T21 16H7zm2-2H19q0-0.83 0.59-1.41T21 12V8q-0.82 0-1.41-.59T19 6H9q0 0.82-.59 1.41T7 8v4q.83 0 1.41.59T9 14zm11 6H3q-.82 0-1.41-.59T1 18V7h2v11h17v2z"/></svg>
+                        <div class="input-container">
+                            <label for="Currency">Currency</label>
+                            <select name="Currency" id="Currency" required>
+                                <option value="">Select Currency</option>
+                                {% for currency in currencies %}
+                                <option value="{{currency.currency_id}}">{{currency.currency_code}}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-form">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,14.08q-0.37,0-0.63-0.26t-0.26-0.63t0.26-0.63T12,12.31t0.63,0.26t0.26,0.63t-0.26,0.63ZM7.37,13.82q-0.26-0.26-0.26-0.63T8,12.31t0.63,0.26t0.26,0.63T8.63,13.82T8,14.08ZM16,14.08q-0.37,0-0.63-0.26t-0.26-0.63T16,12.31t0.63,0.26t0.26,0.63T16,14.08ZM12,18q-0.37,0-0.63-0.26t-0.26-0.63T12,16.23t0.63,0.26t0.26,0.63T12,18ZM7.37,17.74q-0.26-0.26-0.26-0.63T8,16.23t0.63,0.26t0.26,0.63T8.63,17.74T8,18T7.37,17.74ZM16,18q-0.37,0-0.63-0.26T16,16.23t0.63,0.26t0.26,0.63T16,18ZM5.31,21.5q-0.76 0-1.28-.52T3.5 19.69V6.31q0-.76.52-1.28T5.31 4.5H6.69V2.38H8.23V4.5h7.58V2.38h1.5V4.5h1.38q.76 0 1.28.52t.52 1.28V19.69q0 .76-.52 1.28t-1.28.53H5.31zm0-1.5H18.69q.12 0 .21-.1T19 19.69V10.31H5v9.38q0 .12.1.21T5.31 20z"/></svg>
+                        Find Hotels
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z"/></svg>
+                    </button>
+                </form>
+            </div>
+
+            <img src="{{url_for('static',filename='Images/services.png')}}" alt="form banner">
+        </div>
+
+        <div class="available-hotels-container">
+            <div class="available-hotels-title">
+                Available Hotels
+            </div>
+
+            <div class="available-hotels-cards">
+                {% if available_hotels %}
+                    {% for hotel in available_hotels %}
+                    <div class="available-hotel-card">
+                        <div class="hotel-image-container">
+                            <img src="{{url_for('static',filename='Images/Hotels/World-Hotel-London.jpg')}}" alt="default hotel image">
+                        </div>
+
+                        <div class="hotel-card-texts">
+                            <div class="hotel-name">{{hotel.hotel_name}}</div>
+
+                            <div class="hotel-location">
+                                <div class="location-svg-container">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.41,11.41Q14,10.83 14,10q0-0.83-0.59-1.41T12,8T10.59,8.59T10,10t0.59,1.41T12,12t1.41-0.59ZM12,22q-4.02-3.43-6.01-6.36T4,10.2Q4,6.45 6.41,4.22T12,2t5.59,2.22T20,10.2q0,2.5-1.99,5.44Q16.03,18.58 12,22Z"/></svg>
+                                </div>
+                                {{hotel.address}}
+                            </div>
+
+                            <div class="hotel-info">
+                                <div class="hotel-card-contact">
+                                    <div class="phone-svg-container">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.95,21q-3.13,0-6.18-1.36T8.23,15.78q-2.5-2.5-3.86-5.55T3,4.05Q3,3.6 3.3,3.3T4.05,3H8.1Q8.45,3 8.73,3.24T9.05,3.8L9.7,7.3Q9.75,7.7 9.68,7.97T9.4,8.45L6.98,10.9q0.5 0.93 1.19 1.79t1.51 1.66q.78 .78 1.63 1.44T13.1 17l2.35-2.35q.22-.23 .59-.34t.71-.06l3.45.7q.35 .1 .57 .36T21 15.9v4.05q0 .45-.3 .75t-.75 .3ZM6.03 9L7.68 7.35L7.25 5H5.03Q5.15 6.02 5.38 7.02T6.03 9Zm8.95 8.95q.97 .43 1.99 .68T19 18.95v-2.2l-2.35-.48l-1.68 1.68ZM6.03 9Zm8.95 8.95Z"/></svg>
+                                    </div>
+                                    {{hotel.phone}}
+                                </div>
+
+                                <div class="hotel-card-email">
+                                    <div class="email-svg-container">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4,20q-.82 0-1.41-.59T2 18V6q0-.82 .59-1.41T4 4H20q.83 0 1.41.59T22 6V18q0 .82-.59 1.41T20 20H4zm8-7L4 8V18H20V8l-8 5zm0-2l8-5H4l8 5z"/></svg>
+                                    </div>
+                                    {{hotel.email}}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hotel-card-price"><strong>$190</strong> / night</div>
+                    </div>
+                    {% endfor %}
+
+                {% elif request.method == 'POST' %}
+                    <p>No hotels are available for your selected date</p>
+                {% endif %}
+            </div>
+        </div>
+    </main>
+{% endblock %}
